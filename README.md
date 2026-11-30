@@ -1,67 +1,58 @@
 
-🧮 Mathematics for Machine Learning
+# 🧮 Mathematics for Machine Learning
 
-"Python" (https://img.shields.io/badge/Python-3.x-blue?logo=python)
-"NumPy" (https://img.shields.io/badge/NumPy-Scientific_Computing-013243?logo=numpy)
-"Jupyter" (https://img.shields.io/badge/Jupyter-Notebooks-orange?logo=jupyter)
-"Learning" (https://img.shields.io/badge/Focus-Theory%20%2B%20Practice-success)
+![Python](https://img.shields.io/badge/Python-3.x-blue?logo=python)
+![NumPy](https://img.shields.io/badge/NumPy-Scientific_Computing-013243?logo=numpy)
+![Jupyter](https://img.shields.io/badge/Jupyter-Notebook-orange?logo=jupyter)
+![Status](https://img.shields.io/badge/Learning-Hands--On-success)
 
-«Learning the mathematics behind Machine Learning through theory, Python implementation, visualization, and hands-on practice.»
+> Learning the mathematics behind Machine Learning through theory, coding, visualization, and hands-on practice.
 
-📌 About
+## 📌 About
 
-This repository contains my practical study of the mathematical foundations required for Machine Learning.
+This repository documents my practical journey of learning the mathematical foundations of Machine Learning.
 
-I don't just study mathematical concepts theoretically. I implement them using Python and scientific libraries, visualize their behavior, solve practice problems, and connect them with Machine Learning algorithms.
+I don't just watch lectures or memorize formulas. I implement mathematical concepts using Python and NumPy, visualize them, solve practice problems, and connect them with real Machine Learning algorithms.
 
-My goal: Understand the mathematics behind ML algorithms instead of treating them as black boxes.
+My goal is to understand the mathematics behind ML algorithms rather than treating them as black boxes.
 
-📚 Topics Covered
+## 📚 Topics Covered
 
-Mathematics| Key Concepts
-Linear Algebra| Vectors, matrices, dot product, transformations, eigenvalues, PCA
-Calculus| Derivatives, chain rule, partial derivatives, gradients
-Probability| Conditional probability, Bayes' theorem, distributions
-Statistics| Mean, variance, covariance, hypothesis testing
-Optimization| Loss functions, gradient descent, learning rate, convergence
+- **Linear Algebra:** Vectors, matrices, dot product, linear transformations, eigenvalues, PCA
+- **Calculus:** Derivatives, chain rule, partial derivatives, gradients
+- **Probability:** Conditional probability, Bayes' theorem, probability distributions
+- **Statistics:** Mean, variance, covariance, correlation, hypothesis testing
+- **Optimization:** Loss functions, Gradient Descent, learning rate, convergence
 
-🔬 Learning Method
+## 💻 Practical Learning
 
-I follow a practical approach for each concept:
+For each concept, I focus on:
 
-flowchart TD
-    A["Mathematical Theory"] --> B["Understand & Derive"]
-    B --> C["Implement with Python / NumPy"]
-    C --> D["Visualize & Experiment"]
-    D --> E["Practice Problems"]
-    E --> F["Apply to Machine Learning"]
+1. Understanding the mathematical theory
+2. Deriving and understanding formulas
+3. Implementing concepts using Python and NumPy
+4. Visualizing mathematical behavior
+5. Solving practice problems
+6. Applying concepts to Machine Learning
 
-💻 Hands-on Practice
+## 🔬 Hands-on Implementations
 
-My practical work includes:
+My practice includes:
 
-- Implementing mathematical formulas using Python and NumPy
-- Performing vector and matrix operations
-- Exploring statistical concepts through data and simulations
-- Visualizing functions, derivatives, and gradients
-- Experimenting with mathematical parameters
-- Practicing calculations and problem-solving
-- Connecting mathematical concepts with ML algorithms
+- Vector and matrix operations
+- Statistical calculations and probability simulations
+- Mathematical visualization using Matplotlib
+- Derivative and gradient calculations
+- Numerical experiments and problem-solving
+- Implementing mathematical concepts from scratch
 
-🛠️ Tech Stack
+## 🛠️ Technologies
 
-- Python
-- NumPy
-- Pandas
-- Matplotlib
-- Seaborn
-- Plotly
-- Jupyter Notebook
-- Google Colab
+Python · NumPy · Pandas · Matplotlib · Seaborn · Plotly · Jupyter Notebook · Google Colab
 
-🚀 Machine Learning Applications
+## 🧠 Machine Learning Applications
 
-These mathematical foundations help me understand and implement:
+These mathematical foundations help me understand:
 
 - Linear Regression
 - Logistic Regression
@@ -70,14 +61,30 @@ These mathematical foundations help me understand and implement:
 - Neural Networks
 - Backpropagation
 
-📂 Repository
+## 📈 Learning Workflow
 
-Explore the notebooks and practical implementations:
+```text
+Mathematical Theory
+        ↓
+Python Implementation
+        ↓
+Visualization & Experiments
+        ↓
+Practice Problems
+        ↓
+Machine Learning Applications
+```
 
-🔗 "View Maths-for-ML Repository" (https://github.com/rahidmolla/Maths-for-ML)
+## 🚀 Next Goal
 
-🎯 Learning Goal
+Build a strong mathematical foundation and apply it to Machine Learning, Deep Learning, and AI Engineering.
 
-Build a strong mathematical foundation for Machine Learning, Deep Learning, and AI Engineering through consistent practice and implementation.
+**Learning by doing. Understanding by implementing.**
 
-Learning by doing. Understanding by implementing.
+## 👨‍💻 Author
+
+**Rahid Molla**
+
+GitHub: [rahidmolla](https://github.com/rahidmolla)
+
+Repository: [Maths-for-ML](https://github.com/rahidmolla/Maths-for-ML)
